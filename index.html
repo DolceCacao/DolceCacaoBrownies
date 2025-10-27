@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Boas vindas à Dolce Cacao, uma empresa de brownies">
+    <link rel="stylesheet" href="style.css">
+    <title>Dolce Cacao</title>
+    </head>
+    <body>
+        <header>
+            <h1>Dolce Cacao<img src="LOGO (3).png" alt="logo Dolce Cacao"></h1>
+            <p>Boas vindas à dolce cacao, um lugar onde encontrará brownies incriveis.<br>
+            Somos empreendedores que sonham em fazer sucesso vendendo pedaços de felicidade!</p>
+        </header>
+        <main>
+            <!--Introdução-->
+            <section>
+                <h2>Temos brownies deliciosos!</h2>
+                <p>Nossos brownies são feitos com ingredientes de alta qualidade, buscando a melhor esperiência para nossos clientes!</p>
+                <p><strong>Utilizamos cacau 50%!!</strong></p>
+                <p>Temos uma diversidade de sabores!</p>
+                <h2>Nossos sabores:</h2>
+                <p>Tradicional <br>
+                    Leite ninho <br>
+                    Brigadeiro  <br>
+                    Ninho com Brigadeiro <br>
+                    Doce de Leite
+                </p>
+            </section>
+             <!--Tabela de preços-->
+            <section>
+                <h2>Tabela de valores</h2>
+                <table border="1">
+                    <thead>
+                        <tr>
+                            <th>Tipo</th>
+                            <th>Valor</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Brownies recheados:</td>
+                            <td>R$10,00</td>
+                        </tr>
+                        <tr>
+                            <td>Brownie Tradicional:</td>
+                            <td>R$7,50</td>
+                        </tr>
+                        <tr>
+                            <td>Copo de Brownie:</td>
+                            <td>R$7,00</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="2">Peça já o seu!</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </section>
+            <!--Formulário de Duvidas-->
+            <section>
+                <h2>Deixe suas dúvidas!</h2>
+                <form >
+                    <fieldset>
+                        <legend>Informações</legend>
+                        <label for="name">Nome:</label>
+                        <input type="text" id="name" name="name" placeholder="Digite seu nome..."><br>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" placeholder="Digite seu email..."><br>
+                        <label for="duvida">Dúvidas:</label><br>
+                        <textarea name="duvida" id="duvida" rows="4" cols="50" placeholder="Tire suas dúvidas..." ></textarea><br>
+                        <button onclick="alert('Dúvida enviada')">Enviar dúvida</button>
+                    </fieldset>
+                   
+                </form>
+                
+                
+            </section>
+            
+
+        </main>
+        <footer>
+            <p class="paragrafo-footer">&copy Dolce Cacao. Todos os direitos reservados</p>
+            <p class="paragrafo-footer">Para fazer sua encomenda <a href="https://www.instagram.com/dolce.cacao__" target="_blank">clique aqui</a></p>
+        </footer>
+    </body>
+</html>

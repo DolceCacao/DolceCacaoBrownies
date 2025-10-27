@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Borel&family=Comic+Relief:wght@400;700&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body {
+  background-color: #F4F0EA;
+  color: #ac551f;
+  font-family: "Space+Mono", sans-serif;
+  font-weight: 400;
+  display: flex;
+  flex-direction: column;
+
+}
+
+header {
+    padding: 2rem;
+    background-color: #592306;
+    color: #e8d0b2;
+    text-align: center;
+}
+
+h1 {
+    font-family: "Merriweather", sans-serif;
+    font-weight: 900;
+    font-size: 4rem;
+}
+
+p{
+    font-size: 1.5rem;
+}
+
+main{
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+section{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+h2{
+    color: #4a2008;
+    font-size: 1.9rem;
+}
+
+input[type="text"], input[type="email"] {
+    width: 100%;
+    padding: 0.6rem;
+    border: 2px solid #e8d0b2;
+    outline: none;
+    border-radius: 8px;
+    background-color: transparent;
+}
+
+input::placeholder{
+    color: #CBBBA7;
+}
+
+img {
+    width: 10rem;
+    border-radius: 5px;
+    vertical-align: middle;
+}
+
+table {
+    width: 45%;
+    border-collapse: collapse;
+    font-weight: 700;
+}
+
+th {
+    background-color: #e8d0b2;
+    padding: 1rem;
+    color: #4a2008;
+}
+
+td {
+    color: #4a2008;
+    padding: 1rem;
+    text-align: center;
+}
+
+tfoot td{
+    background-color: #592306;
+    color: #F4F0EA;
+}
+
+fieldset {
+    border: 2px solid #e8d0b2;
+    border-radius: 5px;
+    padding: 1rem;
+
+}
+
+legend {
+    color: #4a2008;
+    padding: 0 1;
+}
+
+textarea {
+    background-color: transparent;
+    outline: none;
+    border-radius: 5px;
+    border: 2px solid #e8d0b2;
+
+}
+
+button {
+    background-color: #e8d0b2;
+    border: none;
+    padding: 0.6rem;
+    color: #4a2008;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+footer {
+    background-color: #592306;
+    padding: 2rem;
+    text-align: center;
+}
+
+.paragrafo-footer {
+    color: #F4F0EA;
+}
+
+footer a {
+    text-decoration: none;
+    color: #ac551f;
+}
